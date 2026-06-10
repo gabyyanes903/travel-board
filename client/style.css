@@ -1,0 +1,74 @@
+html, body {
+   height: 100%;
+   background:  #dff3ff;
+}
+
+/* Header Layout */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.header-left h1 {
+  margin: 0;
+}
+
+.header-right button {
+  margin: 0;
+}
+
+/* Home Page Cards */
+#main-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
+.top-container {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+
+.bottom-container {
+  padding: 1rem;
+}
+
+.bottom-container h3 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.bottom-container p {
+  margin: 0.25rem 0;
+}
+
+/* Detail Page */
+.gift-info,
+.destination-info {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.image-container img {
+  width: 100%;
+  border-radius: 12px;
+}
