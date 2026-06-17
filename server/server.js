@@ -1,4 +1,5 @@
 import express from 'express'
+import './config/dotenv.js'
 import destinationsRouter from './routes/destinations.js'
 
 const app = express()
@@ -11,7 +12,7 @@ app.use('/scripts', express.static('./public/scripts'))
 app.get('/', (req, res) => {
   res
     .status(200)
-    .send('<h1 style="text-align: center; margin-top: 50px;">WanderList API</h1>')
+    .send('<h1 style="text-align: center; margin-top: 50px;">Travel Board API</h1>')
 })
 
 app.use('/destinations', destinationsRouter)

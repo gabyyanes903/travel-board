@@ -11,7 +11,7 @@ headerLeft.className = 'header-left'
 
 // Title
 const title = document.createElement('h1')
-title.textContent = 'WanderList'
+title.textContent = 'Travel Board'
 
 // Append title to left container
 headerLeft.appendChild(title)

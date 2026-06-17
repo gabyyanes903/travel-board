@@ -1,3 +1,6 @@
+const requestedUrl = window.location.href.split('/').pop()
+
+
 // Fetch and render all destinations
 const renderDestinations = async () => {
   const response = await fetch('/destinations')
@@ -57,5 +60,11 @@ const renderDestinations = async () => {
   })
 }
 
-// Call the function
-renderDestinations()
+
+if (requestedUrl && requestedUrl !== '') {
+  window.location.href = '/404.html'
+} else {
+  // Call the function
+  renderDestinations()
+}
+
